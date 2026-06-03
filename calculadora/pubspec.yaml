@@ -1,0 +1,57 @@
+name: calculadora
+description: "Calculadora Flutter — Clean Architecture + 16 padrões de design + testes."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Gerenciamento de estado (Padrão BLoC/Cubit)
+  flutter_bloc: ^8.1.6
+
+  # Injeção de dependência (Padrão Service Locator)
+  get_it: ^7.7.0
+
+  # Comparação de objetos por valor nas entidades
+  equatable: ^2.0.5
+
+  # Banco NoSQL orientado a objetos (Padrão Observer nativo via watch)
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+
+  # Banco SQL relacional
+  sqflite: ^2.3.3+1
+  sqflite_common_ffi: ^2.3.4   # Suporte Windows/Linux/macOS
+
+  # Persistir configurações simples (banco ativo)
+  shared_preferences: ^2.3.2
+
+  # Diretório de documentos do app (onde o banco é salvo)
+  path_provider: ^2.1.4
+
+  # Manipulação de caminhos de arquivo
+  path: ^1.9.0
+
+  # Formatação de data/hora no histórico
+  intl: ^0.19.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Mocks para testes unitários (Padrão Mock)
+  mocktail: ^1.0.4
+
+  # Testes de Cubit/Bloc
+  bloc_test: ^9.1.7
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

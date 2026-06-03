@@ -1,0 +1,14 @@
+# Dependências Python para os testes E2E com Appium
+#
+# COMO INSTALAR:
+#   pip install -r requirements.txt
+#
+# PRÉ-REQUISITOS (instalação separada):
+#   1. Node.js: https://nodejs.org
+#   2. Appium: npm install -g appium
+#   3. Driver Flutter: appium driver install flutter
+#   4. Java JDK + Android SDK (para testes Android)
+
+Appium-Python-Client>=3.1.0
+pytest>=7.4.0
+pytest-html>=4.1.0      # Gera relatório HTML dos testes
